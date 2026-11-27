@@ -32,4 +32,10 @@ Both editions were played from New Game through Chaos, the credits, and a Game C
 
 On Floor 40, the blue stone marks walkable passages. The dark patterned rock is solid terrain.
 
-Deep Dungeon design reference from FiendsOfTheElements FF1Randomizer. Original game by Square Enix.
+## Credits
+
+Thanks to the Fiends of the Elements team for the NES Deep Dungeon design. [FF1Randomizer](https://github.com/FiendsOfTheElements/FF1Randomizer)
+
+The PSP format references include 1-800-thewolf’s FF1PSP-Archipelago and gameboy9’s FFRPSP. [FF1PSP-Archipelago](https://github.com/1-800-thewolf/FF1PSP-Archipelago) · [FFRPSP](https://github.com/gameboy9/FFRPSP)
+
+Original game by Square Enix.
