@@ -1,0 +1,33 @@
+# Final Fantasy I PSP Deep Dungeon
+
+By RetchERezzed · v1.0 · Seed DD-0001
+
+Start outside Cornelia Castle, explore 51 generated dungeon floors, and face Chaos on Floor 52. Seven town branches offer supplies and recovery. Find the Rat’s Tail to unlock class promotion through Bahamut, and beat the four Fiends to earn shortcuts to Floors 10, 20, 30, and 40.
+
+[Download the v1.0 patch ZIP](https://github.com/RetchERez/Final-Fantasy-I-PSP-Deep-Dungeon/releases/tag/v1.0)
+
+## Editions
+
+- **Classic** uses enemies and equipment from the main PSP campaign
+- **Anniversary** adds enemies and equipment from the PSP bonus dungeons
+- Both share the DD-0001 floor layouts and progression. Encounters, loot, and save files are separate
+
+## Installation
+
+1. Extract the ZIP and prepare an unmodified **US PSP FW3.03 ISO** of Final Fantasy I 20th Anniversary Edition. The disc ID is **ULUS-10251**, the size is **198,115,328 bytes**, and the CRC32 is **`A3D9CF51`**
+2. In Floating IPS, select **Apply Patch** and choose one of the two BPS files
+3. Select the original ISO as the source and save the output as a new ISO. To install both editions, use the original source ISO each time
+4. Open the patched ISO in PPSSPP and select **New Game**
+
+[Floating IPS](https://github.com/Alcaro/Flips)
+
+Both editions were played from New Game through Chaos, the credits, and a Game Clear reload in PPSSPP v1.20.4. For issues, include your edition, floor or town, and emulator version.
+
+## Gameplay
+
+| Classic | Anniversary |
+| --- | --- |
+| ![Classic dungeon hub](screenshots/01-classic-dungeon-hub.png) | ![Anniversary Floor 40](screenshots/03-anniversary-floor-40.png) |
+| ![Classic Tiamat battle](screenshots/02-classic-tiamat-battle.png) | ![Anniversary battle with Allosaurus and Wyvern](screenshots/04-anniversary-dungeon-battle.png) |
+
+Deep Dungeon design reference from FiendsOfTheElements FF1Randomizer. Original game by Square Enix.
