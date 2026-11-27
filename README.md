@@ -10,13 +10,13 @@ Start outside Cornelia Castle, explore 51 generated dungeon floors, and face Cha
 
 - **Classic** uses enemies and equipment from the main PSP campaign
 - **Anniversary** adds enemies and equipment from the PSP bonus dungeons
-- Both share the DD-0001 floor layouts and progression. Encounters, loot, and save files are separate
+- Both share the DD-0001 floor layouts and progression, with separate encounters, loot, and save files
 
 ## Installation
 
-1. Extract the ZIP and prepare an unmodified **US PSP FW3.03 ISO** of Final Fantasy I 20th Anniversary Edition. The disc ID is **ULUS-10251**, the size is **198,115,328 bytes**, and the CRC32 is **`A3D9CF51`**
+1. Extract the ZIP and prepare an unmodified **US PSP FW3.03 ISO** of Final Fantasy I 20th Anniversary Edition with disc ID **ULUS-10251**, a size of **198,115,328 bytes**, and CRC32 **`A3D9CF51`**
 2. In Floating IPS, select **Apply Patch** and choose one of the two BPS files
-3. Select the original ISO as the source and save the output as a new ISO. To install both editions, use the original source ISO each time
+3. Use the original ISO as the source for each edition and save each patched ISO under a new filename
 4. Open the patched ISO in PPSSPP and select **New Game**
 
 [Floating IPS](https://github.com/Alcaro/Flips)
