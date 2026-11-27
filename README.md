@@ -30,4 +30,6 @@ Both editions were played from New Game through Chaos, the credits, and a Game C
 | ![Classic dungeon hub](screenshots/01-classic-dungeon-hub.png) | ![Anniversary Floor 40](screenshots/03-anniversary-floor-40.png) |
 | ![Classic Tiamat battle](screenshots/02-classic-tiamat-battle.png) | ![Anniversary battle with Allosaurus and Wyvern](screenshots/04-anniversary-dungeon-battle.png) |
 
+On Floor 40, the blue stone marks walkable passages. The dark patterned rock is solid terrain.
+
 Deep Dungeon design reference from FiendsOfTheElements FF1Randomizer. Original game by Square Enix.
